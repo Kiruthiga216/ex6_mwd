@@ -236,6 +236,8 @@ export default Calculator;
 
 ## OUTPUT
 
+![alt text](photo2.png)
+
 
 ## RESULT
 The program for creating BMI Calculator using React Router is executed successfully.
